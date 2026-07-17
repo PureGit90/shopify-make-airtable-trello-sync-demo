@@ -1,0 +1,37 @@
+[
+  {
+    "order_id": "#EW-10482",
+    "customer": "Dana Whitfield",
+    "items": [{"sku": "EW-AVI-BLK", "name": "Aviator - Matte Black", "qty": 1, "stock_remaining": 34}],
+    "total": 148.00,
+    "status": "paid",
+    "notes": "Standard order, no rush flags."
+  },
+  {
+    "order_id": "#EW-10483",
+    "customer": "Marcus Lee",
+    "items": [{"sku": "EW-RND-TRT", "name": "Round - Tortoise", "qty": 2, "stock_remaining": 6}],
+    "total": 276.00,
+    "status": "paid",
+    "notes": "Low stock on this SKU — inventory alert should fire."
+  },
+  {
+    "order_id": "#EW-10484",
+    "customer": "Priya Nair",
+    "items": [{"sku": "EW-CAT-TOR", "name": "Cat-Eye - Tortoiseshell", "qty": 1, "stock_remaining": 58}],
+    "total": 132.00,
+    "status": "paid",
+    "notes": "Customer requested engraving — needs manufacturing note routed to Trello."
+  },
+  {
+    "order_id": "#EW-10485",
+    "customer": "Owen Baptiste",
+    "items": [
+      {"sku": "EW-AVI-GLD", "name": "Aviator - Gold", "qty": 1, "stock_remaining": 21},
+      {"sku": "EW-CASE-BRN", "name": "Leather Case - Brown", "qty": 1, "stock_remaining": 3}
+    ],
+    "total": 214.00,
+    "status": "paid",
+    "notes": "Bundle order, case SKU also low stock."
+  }
+]
