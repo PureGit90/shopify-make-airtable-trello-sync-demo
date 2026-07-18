@@ -1,0 +1,9 @@
+You mentioned forms silently stopping and Make.com scenarios that need finishing, not rebuilding. I put together a working version of the order sync pipeline so you can see how I'd pick up where things left off.
+
+Live demo: https://shopify-make-airtable-trello-demo.streamlit.app/
+
+It simulates orders moving through the full chain: Shopify webhook, Airtable record, Trello card routed to the right column, low-stock alerts firing automatically, and special-instruction orders (like engraving requests) getting flagged with a manufacturing note. Mock Airtable and Trello views included so you can see the actual output shape.
+
+I've done this kind of "complete and fix" work inside Make.com before rather than greenfield builds, connecting Airtable, Trello, and e-commerce platforms through webhooks. The Relay.app to Make.com migration and the silent form failures both sound like specific mapping issues I can dig into directly.
+
+$18/hr to start. Happy to jump on a call and walk through which scenarios are breaking first.
